@@ -1,0 +1,10 @@
+.footer {
+  padding: 14px 24px;
+  text-align: center;
+  border-top: 1px solid var(--border-footer);
+  color: var(--text-muted);
+  font-size: 13px;
+  flex-shrink: 0;
+  background: var(--footer-bg);
+  backdrop-filter: blur(4px);
+}
